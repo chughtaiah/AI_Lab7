@@ -2,7 +2,6 @@
 
 **Course:** Artificial Intelligence (CSC202)
 
-**CLO2:** Implement classical artificial intelligence techniques by coding algorithms from scratch and also apply relevant AI libraries to solve problems.
 
 ## Q1 — Logistic Regression from Scratch
 
